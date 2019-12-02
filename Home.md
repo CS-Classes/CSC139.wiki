@@ -19,4 +19,7 @@ Resume Projects:
 
 Store Projects:
 
+1. [Dachanelle Anderson](https://dachanelle.github.io/Web-Development-Assignments/NewCandyshop(edited).html)
+1. [Decordre Johnson](https://decordre.github.io/https-decordre.github.io-/)
 1. [Lajay Lawrence](https://lajaylawrence.github.io/My-Projects/website/)
+1. [Sidina Whyms](https://sidina242.github.io/https-sidina242.github.io-https-sidina242.github.io-project4-/)
