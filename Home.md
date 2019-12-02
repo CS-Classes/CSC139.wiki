@@ -1,7 +1,6 @@
 Welcome to the CSC139 Web Development wiki!
 
 <b>CSC139-01 Students' </b>
-
 <br>Resume Projects:
 <br>
 1. [Tiffany Horton](https://tiffanyshorton1.github.io/LiveWebsite/)
@@ -9,7 +8,7 @@ Welcome to the CSC139 Web Development wiki!
 1. [Tayler Turner](https://taylerdt.github.io/sticky-web/) 
 
 <br>
-<b>CSC139-02 Students' </b>
+<b>CSC139-02 Students' </b><br>
 Resume Projects:
 
 1. [Dachanelle Anderson](https://dachanelle.github.io/Web-Development-Assignments/)
