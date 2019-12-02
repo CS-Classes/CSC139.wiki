@@ -1,6 +1,6 @@
 Welcome to the CSC139 Web Development wiki!
 
-'''CSC139-01 Students' '''
+<b>CSC139-01 Students' </b>
 
 <br>Resume Projects:
 <br>
@@ -9,7 +9,7 @@ Welcome to the CSC139 Web Development wiki!
 1. [Tayler Turner](https://taylerdt.github.io/sticky-web/) 
 
 <br>
-'''CSC139-02 Students' '''<br>
+<b>CSC139-02 Students' </b>
 Resume Projects:
 
 1. [Dachanelle Anderson](https://dachanelle.github.io/Web-Development-Assignments/)
