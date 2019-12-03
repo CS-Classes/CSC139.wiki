@@ -9,7 +9,9 @@ Welcome to the CSC139 Web Development wiki!
 
 <br>
 <b>CSC139-02 Students' </b><br>
-Resume Projects: [Sample](https://googlefirwebteam.github.io/OOP-With-Web-Dev/Donut_Shop_Project_Files/)
+Resume Projects: 
+
+[Sample](https://googlefirwebteam.github.io/OOP-With-Web-Dev/Donut_Shop_Project_Files/)
 
 1. [Dachanelle Anderson](https://dachanelle.github.io/Web-Development-Assignments/)
 1. [Antoine Bowleg](https://antoinejbowleg.github.io/Web-Development.Fun-index.html/)
