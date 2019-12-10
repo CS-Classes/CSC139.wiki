@@ -11,7 +11,6 @@ Store Projects:
 
 [Sample](https://googlefirwebteam.github.io/OOP-With-Web-Dev/Donut_Shop_Project_Files/)
 
-<br>
 <b>CSC139-02 Students' </b><br>
 Resume Projects: 
 
@@ -21,6 +20,7 @@ Resume Projects:
 1. [Lajay Lawrence](https://lajaylawrence.github.io/My-Projects/Resume/)
 1. [Shantel Thomas](https://shantelat.github.io/CSC-Project3-Index.html/) 
 
+<br/>
 Store Projects:
 
 [Sample](https://googlefirwebteam.github.io/OOP-With-Web-Dev/Donut_Shop_Project_Files/)
