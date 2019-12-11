@@ -11,8 +11,8 @@ Welcome to the CSC139 Web Development wiki!
 1. [Ashanique Moore](https://asha1998.github.io/Web-Development-assign/)
 1. [Tayler Turner](https://taylerdt.github.io/sticky-web/) 
 
-
-Store Projects:<br/>
+<br/>
+Store Projects:
 
 [Sample](https://googlefirwebteam.github.io/OOP-With-Web-Dev/Donut_Shop_Project_Files/)
 
