@@ -12,7 +12,7 @@ Welcome to the CSC139 Web Development wiki!
 1. [Tayler Turner](https://taylerdt.github.io/sticky-web/) 
 
 
-Store Projects:
+Store Projects:<br/>
 
 [Sample](https://googlefirwebteam.github.io/OOP-With-Web-Dev/Donut_Shop_Project_Files/)
 
