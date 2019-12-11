@@ -2,7 +2,7 @@ Welcome to the CSC139 Web Development wiki!
 
 <b>CSC139-01 Students' </b>
 <br>Resume Projects:
-<br>
+
 1. [Makayla Alston](https://makaylaalston39.github.io/OOP-With-Web-Dev/Resume.html)
 1. [Mark Chigaazira](https://markchigy.github.io/web-development/Resume.html)
 1. [Tierra Gardner](https://tierra89.github.io/Resume-Project/)
