@@ -21,6 +21,7 @@ Store Projects:
 1. [Ashanique Moore](https://asha1998.github.io/Web-Development-assign/index3.html)
 1. [Tayler Turner](https://taylerdt.github.io/projectfour4/)
 
+<br>
 <b>CSC139-02 Students' </b><br>
 Resume Projects: 
 
