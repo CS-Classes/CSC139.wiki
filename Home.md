@@ -3,7 +3,10 @@ Welcome to the CSC139 Web Development wiki!
 <b>CSC139-01 Students' </b>
 <br>Resume Projects:
 <br>
+1. [Makayla Alston](https://makaylaalston39.github.io/OOP-With-Web-Dev/Resume.html)
 1. [Mark Chigaazira](https://markchigy.github.io/web-development/Resume.html)
+1. [Tierra Gardner](https://tierra89.github.io/Resume-Project/)
+1. [Christopher Hay](https://chrishay19.github.io/Project-3-/)
 1. [Tiffany Horton](https://tiffanyshorton1.github.io/LiveWebsite/)
 1. [Ashanique Moore](https://asha1998.github.io/Web-Development-assign/)
 1. [Tayler Turner](https://taylerdt.github.io/sticky-web/) 
@@ -18,9 +21,14 @@ Resume Projects:
 
 1. [Dachanelle Anderson](https://dachanelle.github.io/Web-Development-Assignments/)
 1. [Antoine Bowleg](https://antoinejbowleg.github.io/Web-Development.Fun-index.html/)
+1. [Conard Heath](https://conardheath.github.io/resume/)
+1. [Decordre Johnson](https://decordre.github.io/Project-3/)
+1. [Marcus Johnson](https://marcusjohnson7.github.io/Project-3/)
 1. [Jamar Jones](https://jamardoogle23.github.io/Computer-Science/resume.html)
 1. [Lajay Lawrence](https://lajaylawrence.github.io/My-Projects/Resume/)
 1. [Shantel Thomas](https://shantelat.github.io/CSC-Project3-Index.html/) 
+1. [Jean Michel Tine](https://maoussy.github.io/project4-Web-Dev/)
+1. [Sidina Whyms](https://sidina242.github.io/CSS-RESUME/)
 
 <br/>
 Store Projects:
